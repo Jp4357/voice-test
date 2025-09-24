@@ -1,0 +1,19 @@
+#pycache
+__pycache__
+
+#mypy_cache
+.mypy_cache
+
+#venv
+venv
+.venv
+/.venv
+
+
+
+# secrets
+
+client_secrets.json
+credentials.json 
+settings.yaml
+mycreds.txt
